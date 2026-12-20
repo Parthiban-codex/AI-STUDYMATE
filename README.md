@@ -1,46 +1,44 @@
 <h1>AI StudyMate</h1>
 
-<b>Project Overview</b>
+<b>Project Overview</b><br>
 AI StudyMate is an AI-powered web application that helps students learn from uploaded PDF study materials, with answers grounded in the source text and page citations.
 <hr>
-<b>Objectives</b>
-Provide accurate, source-backed answers from uploaded PDFs
-
+<b>Objectives</b><br>
+<p></p>Provide accurate, source-backed answers from uploaded PDFs
 Explain difficult concepts in simple words with examples and summaries
-
-Improve students' learning efficiency and exam preparation
+Improve students' learning efficiency and exam preparation</p>
 <hr>
-<b>Key Features</b>
-PDF Upload and Processing (page-wise extraction and chunking)
+<b>Key Features</b><br>
+<ul><li>PDF Upload and Processing (page-wise extraction and chunking)</li>
 
-Source-Backed Question Answering (with file name and page number)
+<li>Source-Backed Question Answering (with file name and page number)</li>
 
-Explanations and Summaries
+<li>Explanations and Summaries</li>
 
-Quizzes and Flashcards
+<li>Quizzes and Flashcards</li>
 
-Learning Progress Tracking (scores and weak topics)
+<li>Learning Progress Tracking (scores and weak topics)</li>
 
-Grounded AI Responses (refuses to guess when information is missing)
+<li>Grounded AI Responses (refuses to guess when information is missing)</li>
+</ul>
+<b>Proposed Technologies</b><br>
+<ul>
+<li>Python</li>
 
-Proposed Technologies
+<li>Streamlit</li>
 
-Python
+<li>Gemini API</li>
 
-Streamlit
+<li>Sentence Transformers</li>
 
-Gemini API
+<li>ChromaDB</li>
 
-Sentence Transformers
+<li>PyMuPDF</li>
 
-ChromaDB
-
-PyMuPDF
-
-SQLite
+<li>SQLite</li></ul>
 <hr>
-<b>Project Status</b>
+<b>Project Status</b><br>
 Planning Phase – First Review
 <hr>
-<b>Developed By</b>
+<b>Developed By</b><br>
 Parthiban M
