@@ -1,8 +1,13 @@
 import os
+
 from dotenv import load_dotenv
 from google import genai
 
+# Read the API key from the .env file
 load_dotenv()
+
+if not os.getenv("GEMINI_API_KEY"):
+    raise SystemExit("GEMINI_API_KEY not found. Check your .env file.")
 
 client = genai.Client()
 
